@@ -1,26 +1,10 @@
-#项目捐赠列表
-感谢大家的捐赠！
-如果您捐赠了项目但不在下面的列表中，或者希望修改相关信息，请联系qieangel2013（QQ：904208360）
-<table interlaced="enabled">
-<tbody>
-<tr class="ue-table-interlace-color-single">
-<td width="90" valign="top" style="word-break: break-all;">金额<br  /></td>
-<td width="90" valign="top" style="word-break: break-all;">渠道</td>
-<td valign="top" style="word-break: break-all;" width="200">捐赠者</td>
-<td width="35" valign="top" style="word-break: break-all;">感言</td>
-</tr>
-<tr class="ue-table-interlace-color-double">
-<td width="90" valign="top" style="word-break: break-all;">20.00</td><td width="90" valign="top" style="word-break: break-all;">支付宝</td><td valign="top" style="word-break: break-all;" width="173">zoe***@126.com</td>
-<td width="26" valign="top"><br  /></td></tr>
-<tr class="ue-table-interlace-color-single">
-<td width="90" valign="top" style="word-break: break-all;">0.60</td>
-<td width="90" valign="top" style="word-break: break-all;">微信</td><td valign="top" width="173" style="word-break: break-all;">MustLllister</td>
-<td width="26" valign="top"><br  /></td></tr>
-<tr class="ue-table-interlace-color-double">
-<td width="90" valign="top" style="word-break: break-all;">1.68</td><td width="90" valign="top" style="word-break: break-all;">支付宝</td>
-<td valign="top" width="173" style="word-break: break-all;">jenchih 393***@qq.com</td>
-<td width="26" valign="top"><br  /></td></tr>
-<tr class="ue-table-interlace-color-single">
-<td width="90" valign="top"><br  /></td><td width="90" valign="top"><br  /></td>
-<td valign="top" width="173"><br  /></td><td width="26" valign="top"><br  /></td></tr>
-</tbody></table>
+#核心特性
+*基于swoole提供分布式服务器通讯服务
+*基于thrift提供rpc远程调用服务
+*基于HTML5提供在线网络直播平台服务
+*基于swoole提供同步异步数据库连接池服务
+*基于swoole提供异步任务服务器投递任务服务
+*基于vmstat提供服务器硬件实时监控服务
+*基于yac、yaconf提供共享数据、配置服务
+*基于zqf提供高并发计数器、红包、二维码服务
+*很好的支持网页版console的shell服务
